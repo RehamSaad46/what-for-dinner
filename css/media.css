@@ -1,0 +1,60 @@
+@media (max-width: 992px) {
+  nav .dropdown-menu {
+    --bs-dropdown-min-width: auto;
+    max-width: 100%;
+    max-height: 40vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position: static;
+  }
+  .nav-item .dropdown {
+    overflow: auto;
+    position: static;
+  }
+  form {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .Contact form input {
+    width: 100%%;
+  }
+  .Testimonials .card .card-bottom{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+  }
+  .Testimonials .card .card-bottom .card-image {
+  width: 25%;
+  height: 10%; }
+  .FAQ .container{
+  width: 100%;
+  margin-right:0 ;
+}
+}
+@media (max-width: 576px) {
+  nav .dropdown-menu {
+    --bs-dropdown-min-width: auto;
+    max-width: 95%;
+    max-height: 40vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    position: static;
+  }
+  .Contact form input {
+    width: 100%%;
+  }
+  .Testimonials .card .card-bottom{
+    flex-direction: column;
+     justify-content: center;
+    align-items: center;
+    gap: 5px;
+  }
+  .Testimonials .card .card-bottom .card-image {
+  width: 25%;
+  height: 10%; }
+    .FAQ .container{
+  width: 100%;
+  margin-right:0 ;
+}
+}

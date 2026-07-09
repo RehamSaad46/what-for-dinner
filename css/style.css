@@ -1,0 +1,229 @@
+nav .nav-icon {
+  background-color: #fe402b;
+  width: 50px;
+}
+nav img {
+  border: 2px solid #fe402b;
+  width: 40px;
+}
+nav .right-side i {
+  color: gray;
+}
+nav .right-side i:hover {
+  color: #fe402b;
+}
+/* ! hero section */
+.home {
+  background-color: #f8eacb;
+  padding-top: 50px;
+}
+.home .container .card {
+  max-height: 700px;
+  background-color: #fff;
+}
+
+.home .container .card .info .level {
+  background-color: #dbfce7;
+  color: #008236;
+  font-size: 14px;
+}
+.home .container .card .info .type {
+  background-color: #dbeafe;
+  color: #1447e6;
+  font-size: 14px;
+}
+.home .container .card .info .saving i {
+  background-color: antiquewhite;
+  padding: 18px;
+  padding-left: 10px;
+  transition: all 0.3s;
+}
+.home .container .card .info .saving i:hover {
+  background-color: #ffd6a7;
+}
+/*? navs and tabs */
+.nav-tabs {
+  --bs-nav-tabs-link-active-color: #ff6900;
+  --bs-nav-tabs-link-active-border-color: #ff6900;
+  --bs-nav-tabs-border-width: 0;
+  border-bottom: 1px solid #eee;
+}
+
+.nav-tabs .nav-link {
+  margin-bottom: 20px;
+  border: none;
+  background-color: transparent;
+  color: gray;
+  padding-bottom: 10px;
+}
+
+.nav-tabs .nav-link:hover {
+  color: #000;
+}
+.nav-tabs .nav-link.active {
+  border-bottom: 2px solid #ff6900;
+  color: #ff6900;
+  font-weight: bold;
+}
+.home .container .card .info button.last {
+  background: linear-gradient(to right, #ff6300 60%, #fb2e35);
+  transition: all 0.5s;
+}
+.home .container .card .info button.last:hover {
+  background: #ee2f00;
+  transform: scale(1.1);
+}
+.home .container .card .image-side {
+  min-height: 400px;
+  width: 100%;
+}
+.home .container .card .image-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.home .container .card .reviews {
+  top: 20px;
+  left: 10px;
+}
+.home .container .card .time {
+  bottom: 20px;
+   left: 10px;
+   width: 90%;
+}
+.home .container .card .tab-pane {
+  padding: 25px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+.home .container .card #Ingredients {
+  background-color: #fff9eb;
+  max-height: 300px;
+  overflow-y: auto;
+}
+.home .container .card #Ingredients .ingredient-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.home .container .card #Ingredients .ingredient-number {
+  background: #ff5722;
+  color: white;
+  border-radius: 50%;
+  padding: 4px 9px;
+  margin-left: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+.home .container .card .tab-pane::-webkit-scrollbar {
+  width: 10px;
+}
+.home .container .card .tab-pane::-webkit-scrollbar-thumb {
+  background: #ffdbd2;
+  border-radius: 10px;
+}
+.home .container .card .tap {
+  width: 100%;
+  background-color: #f9fafb;
+  border-radius: 10px;
+}
+
+.home .container .card #Instructions {
+  background-color: #fff;
+  max-height: 300px;
+  overflow-y: auto;
+}
+.home .container .card #Instructions .instruction-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.home .container .card #Instructions .instruction-number {
+  background: #ff5722;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 25%;
+  padding: 4px 9px;
+  margin-right: 10px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.home .container .card #Chefs-Tips {
+  background-color: #fff;
+  max-height: 300px;
+  overflow-y: auto;
+}
+.home .container .card #Chefs-Tips .Tips-item {
+  background-color: #fffbeb;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border-radius: 20px;
+  box-shadow: -8px 0px 1px #ffba03;
+}
+.home .container .card #Chefs-Tips .Tips-number {
+  background: #e17100;
+  color: white;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  padding: 4px 9px;
+  margin-right: 10px;
+  font-weight: bold;
+  font-size: 16px;
+}
+.home .container .card #Chefs-Tips p {
+  list-style: none;
+  padding-left: 0;
+}
+.home .container .card .Nutrition-item {
+  background-color: #f9fafb;
+  width: 100%;
+}
+.home .container .card .Calories-icon {
+  background-color: #ffedd4;
+  border-radius: 30%;
+  padding: 10px;
+}
+
+.home .container .card .Carbohydrates-icon {
+  background-color: #fef9c2;
+  border-radius: 30%;
+  padding: 10px;
+}
+.home .container .card .Protein-icon {
+  background-color: #dbeafe;
+  border-radius: 30%;
+  padding: 10px;
+}
+.home .container .card .Fat-icon {
+  background-color: #ffe2e2;
+  border-radius: 30%;
+  padding: 10px;
+}
+.home .container .card .Fiber-icon {
+  background-color: #dbfce7;
+  border-radius: 30%;
+  padding: 10px;
+}
+.home .container .card .Sodium-icon {
+  background-color: #fce7f3;
+  border-radius: 30%;
+  padding: 10px;
+}
+.home .container .tab-content {
+  min-height: 300px;
+  overflow-y: auto;
+}
